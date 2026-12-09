@@ -92,7 +92,8 @@ with tab1:
                        "Penurunan MAE (%)": st.column_config.NumberColumn(format="%.1f")})
 
     st.subheader("Andil m-to-m terhadap inflasi umum")
-    bulan_list = list(pd.to_datetime(df["tanggal"].unique()).sort_values())
+    # Perbaikan: kompatibel dengan pandas versi baru (.unique() tidak lagi punya .sort_values())
+    bulan_list = pd.to_datetime(df["tanggal"]).drop_duplicates().sort_values().tolist()
     pilih_bln = st.select_slider("Bulan", options=bulan_list, value=bulan_list[-1],
                                  format_func=lambda d: pd.Timestamp(d).strftime("%b %Y"))
     a = df[(df["tanggal"] == pilih_bln) & (df["kelompok"] != "Umum")].sort_values("andil_mtom")
