@@ -1,0 +1,13 @@
+Seri,Naive,MA(3),SES,ARIMA,RF,GB,Okt,Nov,Des
+Umum,0.539,0.406,0.361,0.402,0.410,0.394,0.18,0.18,0.18
+"Makanan, Minuman, dan Tembakau",1.462,1.114,1.046,1.074,0.965,1.091,-0.83,0.57,0.33
+Pakaian dan Alas Kaki,0.045,0.038,0.083,0.083,0.066,0.064,0.02,0.02,0.02
+"Perumahan, Air, Listrik, dan Bahan Bakar Rumah Tangga",0.306,0.217,0.208,0.302,1.022,0.831,0.16,0.16,0.16
+"Perlengkapan, Peralatan, dan Pemeliharaan Rutin Rumah Tangga",0.260,0.185,0.173,0.185,0.196,0.201,0.13,0.13,0.13
+Kesehatan,0.140,0.129,0.101,0.129,0.219,0.196,0.19,0.19,0.19
+Transportasi,0.658,0.504,0.484,0.474,0.446,0.462,0.54,0.02,0.35
+"Informasi, Komunikasi, dan Jasa Keuangan",0.060,0.060,0.031,0.031,0.062,0.044,0.00,0.00,0.00
+"Rekreasi, Olahraga, dan Budaya",0.695,0.591,0.588,0.489,0.496,0.570,0.21,0.21,0.21
+Pendidikan,0.098,0.070,0.141,0.150,0.147,0.174,0.19,0.19,0.19
+Penyediaan Makanan dan Minuman/Restoran,0.219,0.147,0.139,0.153,0.151,0.206,0.22,0.22,0.22
+Perawatan Pribadi dan Jasa Lainnya,1.277,1.317,1.251,1.107,1.074,1.098,0.30,0.53,0.41
