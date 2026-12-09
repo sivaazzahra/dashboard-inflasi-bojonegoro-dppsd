@@ -23,8 +23,8 @@ MODEL_PANJANG = {"Naive": "Naive", "MA(3)": "Moving Average 3 bulan", "SES": "Si
 
 @st.cache_data
 def muat():
-    df = p.muat_data("data/data_inflasi.xlsx")
-    hm = pd.read_csv("data/hasil_model.csv")
+    df = p.muat_data("data_inflasi.xlsx")
+    hm = pd.read_csv("hasil_model.csv")
     return df, hm
 
 
